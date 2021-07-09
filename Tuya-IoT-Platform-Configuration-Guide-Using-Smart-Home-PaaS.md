@@ -43,7 +43,8 @@ Link devices by your app account and copy the **Device ID** in the **Device List
 If you use a Tuya Smart or Smart Life app account to link with the Tuya IoT cloud project, you need to select the **Available Zone** according to the **Region** you chose for Tuya Smart or Smart Life account registration.
 
 - Region:  The location you chose when registering a Tuya Smart or Smart Life account.  On Tuya Smart or Smart Life app, tap **Me** > **Settings** > **Account and Security**>**Region**.
-    <img src="https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/1624851876c6a796f629d.png"  height="500pt"/>
+  
+     <img src="https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/1624851876c6a796f629d.png"  height="500pt"/>
 
 
 - Available Zone: The server your cloud project connected to. You must select the corresponding server in terms of the region of the Tuya Smart or Smart Life app, otherwise, you will fail to link your app account into the Tuya IoT Platform.
