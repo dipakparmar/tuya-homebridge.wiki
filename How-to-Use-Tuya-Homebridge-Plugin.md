@@ -1,8 +1,6 @@
 With the Tuya Homebridge plugin, you can easily control smart devices connected to the Tuya IoT Cloud by using HomeKit. This tutorial describes how to install the Tuya official Homebridge plugin to connect smart devices and develop Homebridge plugins.
 
-This video will show you how to install the Tuya official Homebridge plugin and control smart devices using HomeKit.
-
-<iframe src="https://www.youtube.com/embed/YH6d-2VJMaU" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[Youtube tutorial](https://www.youtube.com/watch?v=YH6d-2VJMaU)
 
 ## Prerequisites
 
