@@ -125,4 +125,5 @@
 
 
 **Q：涂鸦云开发项目的 API 产品有免费1年试用期，到期后是否要收费呢？**
+
 A：1 年到期后可以更新免费订阅功能，继续使用免费 API 产品。开发者在开通云开发体验版账号后可以试用所有免费 API 产品，但会有用量限制，详细用量限制请参考 [产品定价](https://developer.tuya.com/cn/docs/iot/membership-service?id=K9m8k45jwvg9j)。
