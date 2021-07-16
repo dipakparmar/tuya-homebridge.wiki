@@ -1,3 +1,5 @@
+[![TEST](https://img.shields.io/badge/Docs-English-orange)](https://github.com/tuya/tuya-homebridge/wiki)[![TEST](https://img.shields.io/badge/Docs-中文-orange)](https://github.com/tuya/tuya-homebridge/wiki/%E4%B8%BB%E9%A1%B5)
+
 Welcome to the tuya-homebridge wiki!
 
 If you are a smart home geek and have a bundle of devices from different platforms, this step-by-step tutorial will help you control smart devices with one single app or tool and develop third-platform integration or plugin. Explore our GitHub repo and find information on installation and much more.
