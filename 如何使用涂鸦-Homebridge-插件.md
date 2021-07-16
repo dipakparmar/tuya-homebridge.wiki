@@ -92,7 +92,7 @@
 	``
 	homebridge -D -U ./config/ -P ./
 	``
-[<img src="https://asciinema.org/a/KMdki4JjhW0sEmAqS6t3YBGtI.svg" width="60%" />](https://asciinema.org/a/KMdki4JjhW0sEmAqS6t3YBGtI?autoplay=1)
+        [<img src="https://asciinema.org/a/KMdki4JjhW0sEmAqS6t3YBGtI.svg" width="60%" />](https://asciinema.org/a/KMdki4JjhW0sEmAqS6t3YBGtI?autoplay=1)
    
 ## 连接 HomeKit
 
