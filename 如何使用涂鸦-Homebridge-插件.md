@@ -1,3 +1,6 @@
+[![TEST](https://img.shields.io/badge/Docs-English-orange)](https://github.com/tuya/tuya-homebridge/wiki/How-to-Use-Tuya-Homebridge-Plugin)
+[![TEST](https://img.shields.io/badge/Docs-中文-orange)](https://github.com/tuya/tuya-homebridge/wiki/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E6%B6%82%E9%B8%A6-Homebridge-%E6%8F%92%E4%BB%B6)
+
 通过涂鸦 Homebridge 插件，您可以使用 HomeKit 轻松控制连接到涂鸦涂鸦 IoT 平台的智能设备。本教程中，我们将向您展示如何使用 HomeKit 安装涂鸦官方 Homebridge 插件和控制智能设备。
 
 ## 前提条件
