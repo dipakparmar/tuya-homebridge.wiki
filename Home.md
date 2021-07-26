@@ -1,4 +1,4 @@
-[![TEST](https://img.shields.io/badge/Docs-English-orange)](https://github.com/tuya/tuya-homebridge/wiki)[![TEST](https://img.shields.io/badge/Docs-中文-orange)](https://github.com/tuya/tuya-homebridge/wiki/%E4%B8%BB%E9%A1%B5)
+[![TEST](https://img.shields.io/badge/Docs-English-orange)](https://github.com/tuya/tuya-homebridge/wiki?_source=2dfa4a1cb5e54b082a272abe7379430f)[![TEST](https://img.shields.io/badge/Docs-中文-orange)](https://github.com/tuya/tuya-homebridge/wiki/%E4%B8%BB%E9%A1%B5)
 
 Welcome to the tuya-homebridge wiki!
 
