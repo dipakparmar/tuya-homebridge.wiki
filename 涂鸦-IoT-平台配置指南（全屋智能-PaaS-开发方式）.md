@@ -21,8 +21,10 @@
 	<img src="https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/1622274180fca85699e8a.png" height="300pt"/>
 5. 点击**创建** 继续项目配置。
 6. 在**批量授权 API 产品**中，选择**设备状态通知** API。
+    
     <img src="https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/1622432517ed64fcb79c3.png" height="500pt"/>
-	> **注意：** **全屋智能 PaaS** 产品 API 已默认选择。
+
+    >**注意：** **全屋智能 PaaS** 产品 API 已默认选择。
 7. 单击**开通授权**。
    
 ## 获取授权密钥
@@ -49,6 +51,7 @@
 如果您通过涂鸦智能或智能生活 App 连接涂鸦云开发项目， 那么您需要根据您在注册涂鸦智能或智能生活 App时选择的**账号所在地**，选择对应的云开发项目的**可用区域**。
 
 - 账号所在地:  您注册涂鸦智能或智能生活 App 时选择的地域。您可以在 App 的 **我的** > **设置** > **账号和安全**>**账号所在地**获取该信息。
+   
     <img src="https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/162486305840c2cf9a0fc.jpg"  height="500pt"/>
 
 
