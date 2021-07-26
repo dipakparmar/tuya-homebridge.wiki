@@ -5,7 +5,7 @@ Welcome to the tuya-homebridge wiki!
 If you are a smart home geek and have a bundle of devices from different platforms, this step-by-step tutorial will help you control smart devices with one single app or tool and develop third-platform integration or plugin. Explore our GitHub repo and find information on installation and much more.
 
 - [Homebridge GitHub Repo](https://github.com/tuya/tuya-homebridge?_source=922c5203526204e64f4af0e5070067ed)
-- [Homebridge JS SDK on npm](https://www.npmjs.com/package/homebridge-tuya-platform)
+- [Homebridge JS SDK on npm](https://www.npmjs.com/package/homebridge-tuya-platform?_source=ce0b8527b06cd3ca2822cc83fe7a0aa4)
 
 ## Step 1: Configure on Tuya IoT Platform
 > **Note:** For the comparison of Tuya cloud development method, see [Development Method](https://developer.tuya.com/en/docs/iot/project_introduction?id=Kakr0vhgtce9s&_source=3d67ff30ef11d5933429fcdf52734d69).
