@@ -68,7 +68,7 @@ Before you run the plugin, you need to edit the `config.json` file of the Homebr
    - `accessId` and `accessKey`: The **Access ID** and **Access Secret** of your cloud project respectively. Go to the [Tuya IoT Platform](https://iot.tuya.com/cloud/?_source=681de17de8fab5904815ae7734942be6) and select your cloud project. Click **Project Overview** and find the **Access ID** and **Access Secret**. 
   ![Image](https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/16220229068dc72e7ebd9.png)
    - `lang`: Keep the default value `en`.
-   - `endPoint`: The availability zone of your cloud project that is available to the region of your Tuya Smart or Smart Life app account. For more information about the availability zones, see [Correspondence of regions and availability zones](https://developer.tuya.com/en/docs/iot/Platform_Configuration_smarthome?id=Kamcgamwoevrx#title-4-Region%20%26%20Available%20Zone%20Correspondence).<span id="endpoint"></span>
+   - `endPoint`: The availability zone of your cloud project that is available to the region of your Tuya Smart or Smart Life app account (**Now no need to select the endpoint, Plugin will automatically fetch it for you**). For more information about the availability zones, see [Correspondence of regions and availability zones](https://developer.tuya.com/en/docs/iot/Platform_Configuration_smarthome?id=Kamcgamwoevrx#title-4-Region%20%26%20Available%20Zone%20Correspondence).<span id="endpoint"></span>
 
       | Availability zone | Endpoint |
       | :---- | :---- |
