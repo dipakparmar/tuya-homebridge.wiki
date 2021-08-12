@@ -3,6 +3,8 @@
 
 通过涂鸦 Homebridge 插件，您可以使用 HomeKit 轻松控制连接到涂鸦涂鸦 IoT 平台的智能设备。本教程中，我们将向您展示如何使用 HomeKit 安装涂鸦官方 Homebridge 插件和控制智能设备。
 
+**点击下方图片，观看操作视频。**
+
 [![Youtube](https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/16287698182ee7461baca.png)](https://www.bilibili.com/video/BV1cP4y1t7X7?zw)
 
 ## 前提条件
