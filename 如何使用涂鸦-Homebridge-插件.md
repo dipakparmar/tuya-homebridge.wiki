@@ -3,6 +3,8 @@
 
 通过涂鸦 Homebridge 插件，您可以使用 HomeKit 轻松控制连接到涂鸦涂鸦 IoT 平台的智能设备。本教程中，我们将向您展示如何使用 HomeKit 安装涂鸦官方 Homebridge 插件和控制智能设备。
 
+[![Youtube](https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/1628769222ce215eb8c3a.png)](https://www.bilibili.com/video/BV1cP4y1t7X7?zw)
+
 ## 前提条件
 
 - 安装 Homebridge。
@@ -45,7 +47,7 @@
 
 使用前需要编辑 Homebridge 插件的`config.json`文件。
 
-1. 进入目录`homebridge-tuya-platform/config`。
+1. 登录 `homebridge-tuya-platform/config`。
     ``
     cd ./node_modules/homebridge-tuya-platform/config
     ``
@@ -53,13 +55,13 @@
     ``
     vim config.json
     ``
-3. 指定`options` 的值。<span id="config"></span>
+3. 配置`options` 参数值。<span id="config"></span>
 
       <img src="https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/1622170243e741924d64f.png" height="500pt"/>
 
-	- `username`和`password`：您在[涂鸦 IoT 平台](https://iot.tuya)上用于链接设备的**涂鸦智能**或**智能生活**账号的用户名和密码。
-	- `accessId` 和 `accessKey`：分别是您的项目的 **Access ID** 和 **Access Secret**。进入[涂鸦 IoT 平台](https://iot.tuya.com/cloud/)，在目标项目的**项目概况**>**授权密钥**或**应用**>**云应用**>**授权密钥**找到 **Access ID** 和 **Access Secret**。
-	![image.png](https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/1622445653aa4020640f5.png)
+	- `username` 和 `password`：您在 [涂鸦 IoT 平台](https://iot.tuya) 上用于链接设备的 **涂鸦智能** 或 **智能生活** 账号的用户名和密码。
+	- `accessId` 和 `accessKey`：分别是您的项目的 **Access ID** 和 **Access Secret**。进入[涂鸦 IoT 平台](https://iot.tuya.com/cloud/)，在目标项目的 **概况**>**云应用授权密钥** 查看 **Access ID** 和 **Access Secret**。
+	![image.png](https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/1628768554014c2b92760.png)
 	- `lang`：保留默认值 `en`。
 	- `endPoint`：您的涂鸦智能或智能生活 App 账号所在地对应云开发项目可用区域的云服务器地址。账号所在地和可用区域对应关系参见[账号所在地和可用区域对应关系](https://developer.tuya.com/cn/docs/iot/Platform_Configuration_smarthome?id=Kamcgamwoevrx#title-4-%E8%B4%A6%E5%8F%B7%E6%89%80%E5%9C%A8%E5%9C%B0%E5%92%8C%E5%8F%AF%E7%94%A8%E5%8C%BA%E5%9F%9F%E5%AF%B9%E5%BA%94%E5%85%B3%E7%B3%BB)。<span id="endpoint"></span>
 	
@@ -72,30 +74,27 @@
 		|美洲东部 | https://openapi-ueaz.tuyaus.com |
 		|西欧 | https://openapi-weaz.tuyaeu.com |
 	
-	- `projectType`：您在创建项目时选择的开发方式。开发方式详见[开发方式](https://developer.tuya.com/cn/docs/iot/project_introduction?id=Kakr0vhgtce9s)。
+	- `projectType`：您在创建项目时选择的开发方式。开发方式详见 [开发方式](https://developer.tuya.com/cn/docs/iot/project_introduction?id=Kakr0vhgtce9s)。
 		- 1：自定义开发
 		- 2：全屋智能 PaaS
 	- `appSchema`：您在涂鸦 IoT 平台上用于连接设备的 App。
 		- tuyaSmart：涂鸦智能 App
 		- smartLife：智能生活 App
-	- `countryCode`：您在登录涂鸦智能或智能生活 App 时所选的国家或地区的[国家代码](https://countrycode.org/)。
+	- `countryCode`：您在登录涂鸦智能或智能生活 App 时所选的国家或地区的 [国家代码](https://countrycode.org/)。
 
 4.保存并退出。
 
 
 ## 运行插件
 
-1. 回到 homebridge-tuya-platform 目录。
+1. 回到 `homebridge-tuya-platform` 目录。
 
-	```
-	cd ..
-	```
+	`cd ..`
 2. 运行插件。
 
-	```
-	homebridge -D -U ./config/ -P ./
-	```
-    [<img src="https://asciinema.org/a/KMdki4JjhW0sEmAqS6t3YBGtI.svg" width="60%" />](https://asciinema.org/a/KMdki4JjhW0sEmAqS6t3YBGtI?autoplay=1)
+	`homebridge -D -U ./config/ -P ./`
+
+[<img src="https://asciinema.org/a/KMdki4JjhW0sEmAqS6t3YBGtI.svg" width="60%" />](https://asciinema.org/a/KMdki4JjhW0sEmAqS6t3YBGtI?autoplay=1)
    
 ## 连接 HomeKit
 
@@ -128,5 +127,4 @@
 
 
 **Q：涂鸦云开发项目的 API 产品有免费1年试用期，到期后是否要收费呢？**
-
 A：1 年到期后可以更新免费订阅功能，继续使用免费 API 产品。开发者在开通云开发体验版账号后可以试用所有免费 API 产品，但会有用量限制，详细用量限制请参考 [产品定价](https://developer.tuya.com/cn/docs/iot/membership-service?id=K9m8k45jwvg9j)。
