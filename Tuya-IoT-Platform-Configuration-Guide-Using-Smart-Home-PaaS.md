@@ -20,7 +20,7 @@ You have registered an account on the [**Tuya Smart** or **Smart Life**](https:/
 
 5. Click **Create** to complete project creation.
 6. On the **Authorize API Products** page, subscribe to the API product **Device status notification**.
-   <img src="https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/1622125804d11f95a118f.png" height="500pt"/>
+   <img src="https://airtake-public-data-1254153901.cos.ap-shanghai.myqcloud.com/content-platform/hestia/1635307284f7e8a7381eb.png" height="500pt"/>
    > **Note**: **Smart home** API products have been selected by default.
 7. Click **Authorize**.
 
